@@ -27,7 +27,7 @@ This API call deletes the specified account.
 
 ##Example
 
-Url - api.upp.io/rest/v1/accounts/58a6b00d4de5a8611522948c 
+Url - https://v2.upp.io/rest/v1/accounts/58a6b00d4de5a8611522948c 
 
 ####Request
 	//header
@@ -43,7 +43,7 @@ Account will be deleted successfully.
 
 For example, if the id of an account is not valid, error will be shown as,  
 
-Url - api.upp.io/rest/v1/accounts/58a68611522b 
+Url - https://v2.upp.io/rest/v1/accounts/58a68611522b 
 
 ###Request
 	//header
