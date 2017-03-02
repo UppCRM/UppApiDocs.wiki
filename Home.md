@@ -25,6 +25,7 @@ In your HTTP request header, use **api_key** parameter to specify the API key.
 
 ###Example to get list of accounts
 **Url** - http://v2.app.io/rest/v1/accounts/
+
 **Method** - GET
 
 ###Response
@@ -94,5 +95,4 @@ In your HTTP request header, use **api_key** parameter to specify the API key.
 * [GET accounts/:id - Get information about an existing account](https://github.com/UppCRM/UppApiDocs/wiki/API-Account-Details)
 * [POST accounts - Create a new account](https://github.com/UppCRM/UppApiDocs/wiki/API-Account-Create)
 * [PUT accounts/:id - Update an existing account](https://github.com/UppCRM/UppApiDocs/wiki/API-Account-Update)
-* [PATCH accounts/:id - Create new or update existing account](https://github.com/UppCRM/UppApiDocs/wiki/API-Account-Path)
 * [DELETE accounts/:id - Remove an existing account](https://github.com/UppCRM/UppApiDocs/wiki/API-Account-Delete)
