@@ -1,6 +1,6 @@
 #Delete Account
 
-**Url** - https://v2.upp.io/rest/v1/accounts/id  
+**Url** - https://v2.upp.io/rest/v1/accounts/:id  
 **Method** - DELETE 
 
 ##Parameters

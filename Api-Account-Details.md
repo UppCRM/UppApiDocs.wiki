@@ -1,6 +1,6 @@
 #Get Account Details
 
-**Url** - https://v2.upp.io/rest/v1/accounts/id  
+**Url** - https://v2.upp.io/rest/v1/accounts/:id  
 **Method** - GET  
 
 ##Parameters
