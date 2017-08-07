@@ -1,9 +1,9 @@
-#Update Account
+# update Account
 
-**Url** - https://v2.upp.io/rest/v1/accounts/:id  
+**Url** - https://app.upp.io/rest/v1/accounts/:id  
 **Method** - PUT 
 
-##Parameters
+## parameters
 
 | Attributes        	| Type         	| Value 					|	Description					| Required		|
 | ------------------	|--------------	| -------------------------	|----------------------------			|-------------		|
@@ -22,19 +22,19 @@
 | noContacts	     	| number       	|    2					| Number of contacts				|	Optional		|
 
 
-##Description
+## description
 
 This API call updates the details of the specified account.      
 Only the attributes that requires an update can be passed as an request.  
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/accounts/58a6b00d4de5a8611522948c 
+Url - https://app.upp.io/rest/v1/accounts/58a6b00d4de5a8611522948c 
  
-###Request:
+### request:
 	//header 
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -43,7 +43,7 @@ Url - https://v2.upp.io/rest/v1/accounts/58a6b00d4de5a8611522948c
 		"phone": "+311-123-456-789",
 	}
 	 										
-###Response:
+### response:
 	{
 		"success": true,
 		"errors": null,
@@ -58,16 +58,16 @@ Url - https://v2.upp.io/rest/v1/accounts/58a6b00d4de5a8611522948c
 
 	}
 
-##Errors
+## errors
 
 For example, if an existing email is entered and phone number is not valid, error will be shown as,   
 
 Url - api.upp.io/rest/v1/accounts/58a6b0011522948c
 
-####Request
+#### request
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -76,7 +76,7 @@ Url - api.upp.io/rest/v1/accounts/58a6b0011522948c
 	}
 
 
-###Response
+### response
 
 	{
 		"result": "",
@@ -87,14 +87,14 @@ Url - api.upp.io/rest/v1/accounts/58a6b0011522948c
 		"success": 0 
 	} 
 
-##Error Messages
+## error Messages
 
 The possible errors for this API calls are listed below.
 
 |	Errors   							|	Explanation																										|
 | ------------------					|------------------------------------------------------------------------------------------											|
 |	Company name is required	field		|	For an account, company name is required field, if company name is not specified error will occur.									|
-| 	Name is required field				|	Accout name is mandatory, if the user doesnt enter the name error will be displayed.												|
+| 	Name is required field				|	Accout name is mandatory, if the user doesn't enter the name error will be displayed.												|
 | 	Name already exist					|	Account name is unqiue, if an user enter existing account name, error will be displayed.											|
 | 	Invalid email			 			|	If an user enter invalid email format, error will occur. eg - account@demo.com													|
 |	Email is required					|	For an account, email is required and if it is not specifed, error will be displayed.											|
@@ -104,4 +104,4 @@ The possible errors for this API calls are listed below.
 |	Invalid deals						|	Deals can have +ve integer value or 0. If -ve value is specified, error will be displayed.										|
 |	Invalid activity					|	An activity can have +ve integer value and 0, but not -ve value. If -ve value is entered, error will be displayed.						|
 |	Invalid contacts					|	Contacts can either +ve integer value or 0, but not -ve value. If -ve value is specified, error will occur.							|
-|	Invalid API KEY					|	If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY							|
+|	Invalid API KEY					|	If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY							|

@@ -1,10 +1,10 @@
-#Delete Deal
+# Delete Deal
 
-**Url** - https://v2.upp.io/rest/v1/deal/:id  
+**Url** - https://app.upp.io/rest/v1/deal/:id  
 
 **Method** - DELETE 
 
-##Parameters
+## parameters
 
 | Attributes        | Type         		| Value 					|	Description					| Required		|
 | ------------------|--------------		| -------------------------	|----------------------------			|-------------		|
@@ -22,22 +22,22 @@
 | closeDate	     | date       			|	465432112				| Close date of deal				|	Optional		|
 | nextFollowupId	| id       			|	452					| Follow up id of deal				|	Optional		|
 
-##Description
+## description
 
 This API call deletes the specified deal. 
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/deal/58a6b00d4de5a86115229489
+Url - https://app.upp.io/rest/v1/deal/58a6b00d4de5a86115229489
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 
-###Response
+### response
 	{
 		"success": true,
 		"errors": null,
@@ -63,20 +63,20 @@ Url - https://v2.upp.io/rest/v1/deal/58a6b00d4de5a86115229489
 		}]
 	}
 
-##Errors
+## errors
 
 For example, if the id of the contact is valid, error will be shown as, 
 
-Url - https://v2.upp.io/rest/v1/deals/58a6b00d11522948c  
+Url - https://app.upp.io/rest/v1/deals/58a6b00d11522948c  
 
-###Request
+### request
 	
 	// header
 	{
-		"api_key": "pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8"
+		"api-key": "pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8"
 	}
 
-###Response
+### response
 
 	{
 		"result": "",
@@ -86,7 +86,7 @@ Url - https://v2.upp.io/rest/v1/deals/58a6b00d11522948c
 		"success": 0
 	}
 
-###Error Messages
+### error Messages
 
 The possible errors for this API calls are listed below.
 
@@ -94,6 +94,6 @@ The possible errors for this API calls are listed below.
 | ------------------			|------------------------------------------------------												|
 | 	Invalid id				|  If the given id is not valid, error will be displayed.       	 										|
 | 	Id is required	field		|  To delete deals, id is required. If id is not specified, it results in error      					|
-| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY	|
+| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY	|
 
 

@@ -1,10 +1,10 @@
-#Delete Ticket
+# Delete Ticket
 
-**Url** - https://v2.upp.io/rest/v1/tickets/:id  
+**Url** - https://app.upp.io/rest/v1/tickets/:id  
 
 **Method** - DELETE 
 
-##Parameters
+## parameters
 
 | Attributes        | Type         	| Value 							|	Description			| Required		|
 | ------------------|--------------	| ----------------------------------	|----------------------------	|-------------		|
@@ -16,39 +16,39 @@
 | description	     | string       	|    Loreum ipsum dolar 				| Ticket Description		|	Optional		|
 | priorityTicket	| id 			|  1.Normal, 2.longterm, 3.high		| Ticket priority 			|	Optional		|
 
-##Description
+## description
 
 This API call deletes the specified ticket.  
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/tickets/58a6b00d4de5a86115229489
+Url - https://app.upp.io/rest/v1/tickets/58a6b00d4de5a86115229489
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 
-###Response
+### response
 
 Ticket will be deleted successfully.  
 
-##Errors
+## errors
 
 For example, if id is not valid, error will be shown as,
 
-Url - https://v2.upp.io/rest/v1/tickets/58a6b00d41522948c 
+Url - https://app.upp.io/rest/v1/tickets/58a6b00d41522948c 
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 
-###Response
+### response
 
 	{
 		"result": "",
@@ -58,7 +58,7 @@ Url - https://v2.upp.io/rest/v1/tickets/58a6b00d41522948c
 		"success": 0
 	} 
 
-##Error Messages
+## error Messages
 
 The possible errors for this API calls are listed below. 
 
@@ -66,7 +66,7 @@ The possible errors for this API calls are listed below.
 | ------------------			|------------------------------------------------------												|
 | 	Invalid id				|  If the given id is not valid, error will be displayed.       	 										|
 | 	Id is required	field		|  To delete ticket, id is required. If id is not specified, it results in error      					|
-| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY	|
+| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY	|
 
 
 

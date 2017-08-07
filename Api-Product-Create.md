@@ -1,10 +1,10 @@
-#Create Product
+# create Product
 
-**Url** - https://v2.upp.io/rest/v1/products/   
+**Url** - https://app.upp.io/rest/v1/products/   
 
 **Method** - POST 
 
-##Parameters
+## parameters
 
 | Attributes        | Type         	| Value 					|	Description			| Required		|
 | ------------------|-------------		| -------------------------	|----------------------------	|-------------		|
@@ -16,19 +16,19 @@
 | orderValueIncl	| string       	|    €12.10				| Order value Including vat	|	Optional		|
 | description	     | string       	|    Loreum ipsum dolar 		| Product Description		|	Optional		|
 
-##Description
+## description
 
 This API call create a new product with given details. 
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/products
+Url - https://app.upp.io/rest/v1/products
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -50,7 +50,7 @@ Url - https://v2.upp.io/rest/v1/products
 		],
 	}
 
-###Response
+### response
 	{
 		"success": true,
 		"errors": null,
@@ -78,15 +78,15 @@ Url - https://v2.upp.io/rest/v1/products
 
 	}
 
-##Errors
+## errors
 
 For example, if title of the product is not entered and if the price is not valid, error will be shown as,
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -96,7 +96,7 @@ For example, if title of the product is not entered and if the price is not vali
 	}
 
 
-###Response
+### response
 	
 	{
 		"result": "",
@@ -107,7 +107,7 @@ For example, if title of the product is not entered and if the price is not vali
 		"success": 0
 	} 
 
-##Error Messages
+## error Messages
 
 The possible errors for this API call are listed below.
 
@@ -118,7 +118,7 @@ The possible errors for this API call are listed below.
 | 	Invalid price excluding vat		|  Price excluding vat accepts +ve values. If -ve values are specified, it results in error.  							|
 | 	Invalid product status			|  The status of the product is either active or inactive. If the status is not a valid status, then it results in error.	|
 | 	Invalid teamid					|  Team id should be valid. If it is not a valid team id it results in error. eg -  context.team[0]						|
-| 	Invalid API KEY				|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY			|
+| 	Invalid API KEY				|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY			|
 
 
 

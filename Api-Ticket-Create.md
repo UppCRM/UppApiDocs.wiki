@@ -1,10 +1,10 @@
-#Create Ticket
+# Create Ticket
 
-**Url** - https://v2.upp.io/rest/v1/tickets/  
+**Url** - https://app.upp.io/rest/v1/tickets/  
 
 **Method** - POST 
 
-##Parameters
+## parameters
 
 | Attributes        | Type         	| Value 							|	Description			| Required		|
 | ------------------|-------------		| ----------------------------------	|----------------------------	|-------------		|
@@ -16,19 +16,19 @@
 | priorityTicket	| id 			|  1.Normal, 2.longterm, 3.high		| Ticket priority 			|	Optional		|
 
 
-##Description
+## description
 
 This API call creates a new ticket with given details.
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/tickets
+Url - https://app.upp.io/rest/v1/tickets
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -50,7 +50,7 @@ Url - https://v2.upp.io/rest/v1/tickets
 		],
 	}
 
-###Response
+### response
 
 	{
 		"success": true,
@@ -77,15 +77,15 @@ Url - https://v2.upp.io/rest/v1/tickets
 
 	}
 
-##Errors
+## errors
 
 For example, if ticket title is not specified, error will be shown as, 
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -93,7 +93,7 @@ For example, if ticket title is not specified, error will be shown as,
 	}
 
 
-###Response
+### response
 	
 	{
 		"result": "",
@@ -103,15 +103,15 @@ For example, if ticket title is not specified, error will be shown as,
 		"success": 0
 	}  
 
-##Error Messages
+## error Messages
 
 The possible error for this API call is listed below.
 
 |	Errors       					| Explanation																						|
 | ------------------				|------------------------------------------------------													|
 | 	Title is required field			|  To create a ticket, title is mandatory. If title is not specified, error will be displayed.						|
-| 	Title already exist				|  Ticket title is uniqe, if the existing title is entered, error will be displyed.								| 									
+| 	Title already exist				|  Ticket title is uniqe, if the existing title is entered, error will be displayed.								| 									
 |	Invalid ticket status			|  Ticket status can be open, pending, closed. If none of the ticket status is enabled, it results in error.			|
 | 	Invalid ticket priorty			|  Ticket priority can be new, open, pending, closed. If none of the priority is selected, error will be displayed.	|
 | 	Invalid teamid					|  Team id should be valid. If the entered team id is not valid, error will be displayed.eg -  context.team[0].		|
-| 	Invalid API KEY				|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY.		|
+| 	Invalid API KEY					|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY.		|

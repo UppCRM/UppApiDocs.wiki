@@ -1,10 +1,10 @@
-#Create Order
+# create Order
 
-**Url** - https://v2.upp.io/rest/v1/orders/  
+**Url** - https://app.upp.io/rest/v1/orders/  
 
 **Method** - POST 
 
-##Parameters
+## parameters
 
 | Attributes		| Type			| Value					|	Description			| Required		|    
 | ------------------|--------------	| --------------------------	|-----------------------		|-------------		|  
@@ -20,19 +20,19 @@
 | priceExclVat		| number			|    45 					| Order price excluding vat	|	yes			|
 
 
-##Description
+## description
 
 This API call creates the new order with the given details.
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/orders
+Url - https://app.upp.io/rest/v1/orders
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -58,7 +58,7 @@ Url - https://v2.upp.io/rest/v1/orders
 		],
 	}
 
-###Response
+### response
 
 	{
 		"success": true,
@@ -89,15 +89,15 @@ Url - https://v2.upp.io/rest/v1/orders
 
 	}
 
-##Errors
+## errors
 
 For example, if order title and price excluding vat is not entered, error will be shown as,
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -106,7 +106,7 @@ For example, if order title and price excluding vat is not entered, error will b
 	}
 
 
-###Response
+### response
 	
 	{
 		"result": "",
@@ -117,7 +117,7 @@ For example, if order title and price excluding vat is not entered, error will b
 		"success": 0
 	} 
 
-##Error Messages
+## error Messages
 
 The possible errors for this API call are listed below.
 
@@ -129,5 +129,5 @@ The possible errors for this API call are listed below.
 | 	Invalid product status			|  Order status should be either "active" or "Inactive". If product status is not selected, it results in error.        |
 | 	Invalid teamid					|  If the team id is not valid, error will be displayed. eg -  context.team[0]									|
 | 	Invalid product number			|  Product number should be +ve value. If it has -ve value, it results in error. eg: 12     						|
-|	Invalid API KEY				|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY		|
+|	Invalid API KEY				|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY		|
 

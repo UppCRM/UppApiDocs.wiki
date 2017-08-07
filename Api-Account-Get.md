@@ -1,9 +1,9 @@
-#Get Account
+# get Account
 
-**Url** - https://v2.upp.io/rest/v1/accounts/  
+**Url** - https://app.upp.io/rest/v1/accounts/  
 **Method** - GET 
 
-##Parameters
+## parameters
 
 | Attributes        	| Type         	| Value 					|	Description					| Required		|
 | ------------------	|--------------	| -------------------------	|----------------------------			|-------------		|
@@ -22,86 +22,100 @@
 | noContacts	     	| number       	|    2					| Number of contacts				|	Optional		|
 
 
-##Description
+## description
 
 This API call returns the list of all the accounts.
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/accounts/      
+Url - https://app.upp.io/rest/v1/accounts/      
 
-###Response
-	{
-		"success": true,
-		"errors": null,
-		"result":{
-			"data":[{
-				"id": "58a6b00d4de5a86115229489",
-				"companyName": "Account1",
-				"name": "acc1",
-				"email": "account1@demo.com",
-				"phone": "+31-123-456-789",
-				"image": "account1.png",
-				"address": {
-					"street": "Gabberstraat",
-					"streetNumber": "32A",
-					"postcode": "3283BV",
-					"city": "Amsterdam",
-					"country": "Nederlands"
-				},
-				"noDeals":"4",
-				"noActivity": "3",
-				"noContacts": "6",
-				"customFields": [
-					{
-						identifier: "transactionsThisMonth",
-						value: 20
-					}
-				],
-				"createdOn": "ISODate("2016-09-03T09:01:53.354Z")",
-				"modifiedOn": "ISODate("2016-09-03T09:01:53.354Z")"
-			},{
-				"id": "58a6b00d4de5a8611522948b",
-				"companyName": "Account2",
-				"name": "acc2",
-				"email": "account2@demo.com",
-				"phone": "+31-123-456-789",
-				"image": "account2.png",
-				"address": {
-					"street": "Gabberstraat",
-					"streetNumber": "32B",
-					"postcode": "3283BV",
-					"city": "Amsterdam",
-					"country": "Nederlands"
-				},
-				"noDeals":"3",
-				"noActivity": "4",
-				"noContacts": "3",
-				"customFields": [
-					{
-						identifier: "transactionsThisMonth",
-						value: 50
-					}
-				],
-				"createdOn": "ISODate("2016-09-03T09:01:53.354Z")",
-				"modifiedOn": "ISODate("2016-09-03T09:01:53.354Z")"
-			}],
-			"total":2,
-			"limit":0,
-			"skip":0
-		}
-	}
+### response
+		{
+   "errors" : null,
+   "result" : {
+      "noActivity" : 0,
+      "email" : "info@example.com",
+      "latitude" : 52.3718232,
+      "phones" : [
+         {
+            "label" : "Mobile",
+            "value" : "0600000000"
+         },
+         {
+            "value" : "0600000000",
+            "label" : "Work"
+         }
+      ],
+      "companyName" : "",
+      "address" : {
+         "country" : "NL",
+         "streetNumber" : "Number",
+         "street" : "Streetname",
+         "countryName" : "Country",
+         "city" : "Cityname",
+         "title" : "Address"
+      },
+      "addresses" : [
+         {
+            "country" : "NL",
+            "streetNumber" : "Number",
+            "street" : "Streetname",
+            "countryName" : "Country",
+            "title" : "Address",
+            "city" : "Cityname"
+         }
+      ],
+      "image" : "274bb2d0-c47d-4f17-b7f6-bba81e84b79f.png",
+      "createdOn" : "2017-03-23T08:51:19.413Z",
+      "imageUrl" : "image.png",
+      "assigneeId" : "58ca74ad17e7391b7b5b7a8f",
+      "modifiedOn" : "2017-07-25T20:05:18.862Z",
+      "emails" : [
+         {
+            "value" : "info@example.com",
+            "label" : "Work"
+         },
+         {
+            "label" : "Home",
+            "value" : "info@example.com"
+         }
+      ],
+      "customFields" : {
+         "Type" : "",
+         "AppVersion" : "7",
+         "MB'sverbruik" : ""
+      },
+      "id" : "58d38c87d05aa8584d707763",
+      "name" : "Name",
+      "noDeals" : 0,
+      "displayName" : "Name",
+      "tags" : [
+         {
+            "text" : "ddd"
+         },
+         {
+            "text" : "wq"
+         }
+      ],
+      "noContacts" : 0,
+      "longitude" : 4.8970084,
+      "teamId" : "58cbd55320795e5fb114b51a",
+      "isArchived" : false
+   },
+   "success" : true
+}
 
-##Errors
+## errors
 
 For example, if API KEY is not valid, error will be shown as,  
 
-Url - https://v2.upp.io/rest/v1/accounts/ 
+Url - https://app.upp.io/rest/v1/accounts/ 
 
-###Request
+### request
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 
 ###*Response
@@ -113,13 +127,13 @@ Url - https://v2.upp.io/rest/v1/accounts/
 		"success": 0
 	} 
 
-##Error Messages
+## error Messages
 
-The possible errors for this API call is listed below.
+The possible error for this API call is listed below.
 
 |	Errors      				|				Explanation																	|
 | ------------------			|------------------------------------------------------												|
-| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY	|
+| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY	|
 
 
 

@@ -1,10 +1,10 @@
-#Get Deals
+# get Deals
 
-**Url** - https://v2.upp.io/rest/v1/deal  
+**Url** - https://app.upp.io/rest/v1/deal  
 
 **Method** - GET  
 
-##Parameters
+## parameters
 
 | Attributes        | Type         		| Value 					|	Description					| Required		|
 | ------------------|--------------		| -------------------------	|----------------------------			|-------------		|
@@ -22,15 +22,15 @@
 | closeDate	     | date       			|	465432112				| Close date of deal				|	Optional		|
 | nextFollowupId	| id       			|	452					| Follow up id of deal				|	Optional		|
 
-##Description
+## description
 
 This API call returns the list of all deals. 
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/deal
+Url - https://app.upp.io/rest/v1/deal
 
-###Response
+### response
 
 	{
 		"success":true,
@@ -91,20 +91,20 @@ Url - https://v2.upp.io/rest/v1/deal
 		}
 	}
 
-##Errors
+## errors
 
 For example, if API KEY is not valid, error will be shown as, 
 
-Url - https://v2.upp.io/rest/v1/deals/ 
+Url - https://app.upp.io/rest/v1/deals/ 
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 
-###Response
+### response
 
 	{
 		"result": "",
@@ -114,12 +114,12 @@ Url - https://v2.upp.io/rest/v1/deals/
 		"success": 0
 	}
 
-##Error Messages
+## error Messages
 
 The possible errors for this API call is listed below.
 
 |	Errors      				|				Explanation																	|
 | ------------------			|------------------------------------------------------												|
-| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY	|
+| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY	|
 
 

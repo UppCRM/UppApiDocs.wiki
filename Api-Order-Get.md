@@ -1,10 +1,10 @@
-#Get Order
+# get Order
 
-**Url** - https://v2.upp.io/rest/v1/orders  
+**Url** - https://app.upp.io/rest/v1/orders  
 
 **Method** - GET  
 
-##Parameters
+## parameters
 
 | Attributes		| Type			| Value					|	Description			| Required		|    
 | ------------------|--------------	| --------------------------	|-----------------------		|-------------		|  
@@ -20,16 +20,16 @@
 | accountId		| id				|    1  					| Account id of the order	|	Optional		|
 | priceExclVat		| number			|    45 					| Order price excluding vat	|	yes			|
 
-##Description
+## description
 
 This API call returns the list of all the orders. 
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/orders
+Url - https://app.upp.io/rest/v1/orders
 
 
-###Response
+### response
 	{
 		"success":true,
 		"errors":null,
@@ -85,20 +85,20 @@ Url - https://v2.upp.io/rest/v1/orders
 		
 	}
 
-##Errors
+## errors
 
 For example, if API KEY is not valid, error will be shown as,  
 
-Url - https://v2.upp.io/rest/v1/orders/ 
+Url - https://app.upp.io/rest/v1/orders/ 
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7g58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7g58S2DaohZN6NULvKxQpKOskzE8
 	}
 
-###Response
+### response
 
 	{
 		"result":"",
@@ -109,11 +109,11 @@ Url - https://v2.upp.io/rest/v1/orders/
 		
 	}
 
-##Error Messages
+## error Messages
 
-The possible errors for this API call is listed below.
+The possible error for this API call is listed below.
 
 |	Errors      				|				Explanation																	|
 | ------------------			|------------------------------------------------------												|
-| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY	|
+| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY	|
 

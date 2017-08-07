@@ -1,10 +1,10 @@
-#Create Deal
+# create Deal
 
-**Url** - https://v2.upp.io/rest/v1/deal/  
+**Url** - https://app.upp.io/rest/v1/deal/  
 
 **Method** - POST 
 
-##Parameters
+## parameters
 
 | Attributes        | Type         		| Value 					|	Description					| Required		|
 | ------------------|--------------		| -------------------------	|----------------------------			|-------------	|
@@ -21,19 +21,19 @@
 | closeDate	     | date       			|	465432112				| Close date of deal				|	yes			|
 | nextFollowupId	| id       			|	452					| Follow up id of deal				|	Optional		|
 
-##Description
+## description
 
 This API call creates a new deal with specified details.
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/deals
+Url - https://app.upp.io/rest/v1/deals
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -59,7 +59,7 @@ Url - https://v2.upp.io/rest/v1/deals
 		], 
 	}
 
-###Response
+### response
 
 	{
 		"success": true,
@@ -92,21 +92,21 @@ Url - https://v2.upp.io/rest/v1/deals
 
 	}
 
-##Errors
+## errors
 
 For example, if the title of the deal is not valid and if the deal value is not specified, error will be shown as,
 
-###Request
+### request
 
 	{
-		"api_key": "pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8"
+		"api-key": "pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8"
 	}
 	{
 		"title": "54645",
 		"value": ""
 	}
 
-###Response
+### response
 
 	{
 		"result": "",
@@ -118,7 +118,7 @@ For example, if the title of the deal is not valid and if the deal value is not 
 	}
 
 
-##Error Messages
+## error Messages
 
 The possible error for this API call are listed below. 
 
@@ -132,7 +132,7 @@ The possible error for this API call are listed below.
 | 	Value is required field			|	Deal value should be specified. If the deal value is not specified, error will be displayed. eg - 5			|
 |	Invalid value					|	Deal value should be +ve. If -ve value is entered, error will be displayed. eg: 30						|
 | 	Close date id required			|	Close date is the mandatory for deal. If date is not selected, error will be displayed					|				
-| 	Invalid API KEY				|	If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY	|
+| 	Invalid API KEY				|	If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY	|
 
 
 

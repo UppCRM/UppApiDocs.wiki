@@ -1,14 +1,14 @@
-#Update Order
+# update Order
 
-**Url** - https://v2.upp.io/rest/v1/orders/:id  
+**Url** - https://app.upp.io/rest/v1/orders/:id  
 
-**Method** - PUT 
+**Method** - PUT
 
-##Parameters
+## parameters
 
 | Attributes		| Type			| Value					|	Description			| Required		|    
 | ------------------|--------------	| --------------------------	|-----------------------		|-------------		|  
-| id		          | Integer			| 58a6b00d4de5a8611522948c  	| Order id        			|	Optional		| 
+| id		          | Integer			| 58a6b00d4de5a8611522948c  	| Order id        			|	Optional		|
 | statusPayment	| string			|   Open                   	| Status of the payment		|	Yes 			|  
 | identifier		| string  		|    ORD-1				| Identifier of the order	|	Optional		|  
 | title			| string       	|    Order1				| Title of the order		|	Yes			|  
@@ -20,21 +20,21 @@
 | accountId		| id				|    1  					| Account id of the order	|	Optional		|
 | priceExclVat		| number			|    45 					| Order price excluding vat	|	yes			|
 
-##Description
+## description
 
 This API call updates the details of the specified order.  
 
-Only the attributes that requires an update can be passed as an request. 
+Only the attributes that requires an update can be passed as an request.
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/orders/58a6b00d4de5a8611522948c
+Url - https://app.upp.io/rest/v1/orders/58a6b00d4de5a8611522948c
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -44,7 +44,7 @@ Url - https://v2.upp.io/rest/v1/orders/58a6b00d4de5a8611522948c
 		"noProducts": "12"
 	}
 
-###Response
+### response
 
 	{
 		"success": true,
@@ -58,19 +58,19 @@ Url - https://v2.upp.io/rest/v1/orders/58a6b00d4de5a8611522948c
 				"noProducts": "12"
 			}]
 		}
-	} 
+	}
 
-##Errors
+## errors
 
-For example, if the existing order title is specified, error will be shown as, 
+For example, if the existing order title is specified, error will be shown as,
 
-Url - https://v2.upp.io/rest/v1/orders/58a6ba8611522948c
+Url - https://app.upp.io/rest/v1/orders/58a6ba8611522948c
 
-##Request
+## request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 	//data
 	{
@@ -78,18 +78,18 @@ Url - https://v2.upp.io/rest/v1/orders/58a6ba8611522948c
 	}
 
 
-###Response
+### response
 
 	{
 		"result": "",
 		"errors": [
 			"Title already exist"
 		}
-	} 
+	}
 
-##Error Messages
+## error Messages
 
-The possible errors for this API call are listed below. 
+The possible errors for this API call are listed below.
 
 
 |	Errors       					|	Explanation																					|
@@ -102,4 +102,4 @@ The possible errors for this API call are listed below.
 | 	Invalid product status			|  Order status should be either "active" or "Inactive". If product status is not selected, it results in error.        |
 | 	Invalid teamid					|  If the team id is not valid, error will be displayed. eg -  context.team[0]									|
 | 	Invalid product number			|  Product number should be +ve value. If it has -ve value, it results in error. eg: 12     						|
-|	Invalid API KEY				|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY.		|
+|	Invalid API KEY				|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY.		|

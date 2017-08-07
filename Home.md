@@ -11,15 +11,15 @@ It allows developers to seamlessly integrate UPP accounts, deals, followups, pro
 
 Upp REST APIs requires a valid API key to authenticate your request. Only an account administrator can access or generate API Key.   
 
-In your HTTP request header, use **api_key** parameter to specify the API key.  
+In your HTTP request header, use **api-key** parameter to specify the API key.  
 
 #### Following guide explains how to generate an API key
 
 * In console, click on user icon, Settings -> API Access. "Team API Access" popup will be displayed.  
 ![apikey_setting](https://github.com/UppCRM/UppApiDocs/wiki/images/apikey_setting.png)
-* Click on "Generate NEw Key", button. API KEY will be generated.
+* Click on "Generate New Key", button. API KEY will be generated.
 * Select the "user".
-* Make sure you fill all the mandatory details and click save button.  
+* Make sure you fill out all mandatory details and click save button.  
 ![apikey_dialog](https://github.com/UppCRM/UppApiDocs/wiki/images/apikey_dialog.png)
 * API KEY will be generated successfully. 
 

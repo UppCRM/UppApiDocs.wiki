@@ -1,10 +1,10 @@
-#Get Ticket
+# get Ticket
 
-**Url** - https://v2.upp.io/rest/v1/tickets  
+**Url** - https://app.upp.io/rest/v1/tickets  
 
 **Method** - GET  
 
-##Parameters
+## parameters
 
 | Attributes        | Type         	| Value 							|	Description			| Required		|
 | ------------------|-------------		| ----------------------------------	|---------------------------	|-------------		|
@@ -16,16 +16,16 @@
 | description	     | string       	|    Loreum ipsum dolar 				| Ticket Description		|	Optional		|
 | priorityTicket	| id 			|  1.Normal, 2.longterm, 3.high		| Ticket priority 			|	Optional		|
 
-##Description
+## description
 
 This API call returns the list of all the tickets.  
 
-##Example
+## example
 
-Url - https://v2.upp.io/rest/v1/tickets
+Url - https://app.upp.io/rest/v1/tickets
 
 
-###Response
+### response
 
 	{
 		"success":true,
@@ -74,20 +74,20 @@ Url - https://v2.upp.io/rest/v1/tickets
 		}
 	}
 
-##Errors
+## errors
 
 For example, if API KEY is not valid, error will be shown as,
 
-Url - https://v2.upp.io/rest/v1/tickets/ 
+Url - https://app.upp.io/rest/v1/tickets/ 
 
-###Request
+### request
 
 	//header
 	{
-		"api_key": pLBhQ7ihuM0JXNVI7g58S2DaohZN6NULvKxQpKOskzE8
+		"api-key": pLBhQ7ihuM0JXNVI7g58S2DaohZN6NULvKxQpKOskzE8
 	}
 
-###Response
+### response
 
 	{
 		"result":"",
@@ -98,11 +98,11 @@ Url - https://v2.upp.io/rest/v1/tickets/
 		
 	}
 
-##Error Messages
+## error Messages
 
-The possible errors for this API call is listed below.
+The possible error for this API call is listed below.
 
 |	Errors      				|				Explanation																	|
 | ------------------			|------------------------------------------------------												|
-| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified doesnt match, then it results in Invalid API KEY	|
+| 	Invalid API KEY			|  If the generated API KEY and the API KEY that is specified don't match, then it results in invalid API KEY	|
 
