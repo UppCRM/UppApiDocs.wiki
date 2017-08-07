@@ -31,8 +31,7 @@ This API call returns the list of all the accounts.
 Url - https://app.upp.io/rest/v1/accounts/      
 
 ### response
-{
-"errors" : null,
+{ "errors" : null,
    "result" : {
       "noActivity" : 0,
       "email" : "info@example.com",
@@ -118,7 +117,7 @@ Url - https://app.upp.io/rest/v1/accounts/
 		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
 
-###*Response
+### Response
 	{
 		"result": "",
 		"errors": [
